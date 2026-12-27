@@ -91,31 +91,6 @@ Software Engineering student at **SMKN 12 Jakarta** focused on full-stack web ap
 
 ---
 
-### GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Hiraetha&show_icons=true&include_all_commits=true&bg_color=0D1117&border_color=30363D&title_color=10B981&icon_color=10B981&text_color=E5E7EB&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=Hiraetha&show_icons=true&include_all_commits=true&bg_color=F8FAFC&border_color=E2E8F0&title_color=059669&icon_color=059669&text_color=0F172A&border_radius=12" />
-    <img alt="Hiraetha's GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=Hiraetha&show_icons=true&include_all_commits=true&bg_color=0D1117&border_color=30363D&title_color=10B981&icon_color=10B981&text_color=E5E7EB&border_radius=12" height="175" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Hiraetha&layout=compact&langs_count=6&bg_color=0D1117&border_color=30363D&title_color=10B981&text_color=E5E7EB&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Hiraetha&layout=compact&langs_count=6&bg_color=F8FAFC&border_color=E2E8F0&title_color=059669&text_color=0F172A&border_radius=12" />
-    <img alt="Hiraetha's Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Hiraetha&layout=compact&langs_count=6&bg_color=0D1117&border_color=30363D&title_color=10B981&text_color=E5E7EB&border_radius=12" height="175" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Hiraetha&background=0D1117&border=30363D&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=E5E7EB&currStreakNum=F9FAFB&sideNums=F9FAFB&dates=9CA3AF&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Hiraetha&background=F8FAFC&border=E2E8F0&ring=059669&fire=059669&currStreakLabel=059669&sideLabels=0F172A&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&border_radius=12" />
-    <img alt="Hiraetha's GitHub Streak" src="https://streak-stats.demolab.com/?user=Hiraetha&background=0D1117&border=30363D&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=E5E7EB&currStreakNum=F9FAFB&sideNums=F9FAFB&dates=9CA3AF&border_radius=12" height="175" />
-  </picture>
-</p>
-
----
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
