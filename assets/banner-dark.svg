@@ -1,0 +1,78 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ibnu Abi Ad-Dunya — Full-Stack and Mobile Software Engineer">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 40) rotate(135) scale(520 340)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#11161F"/>
+    </linearGradient>
+    <linearGradient id="accent-line-dark" x1="56" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-dark)">
+    <!-- Base & architectural grid -->
+    <rect width="1200" height="320" fill="url(#bg-dark)"/>
+    <rect width="1200" height="320" fill="url(#grid-dark)"/>
+    <rect width="1200" height="320" fill="url(#glow-dark)"/>
+
+    <!-- Left Column: Identity -->
+    <!-- Status Pill -->
+    <rect x="56" y="44" width="320" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="74" cy="58" r="4" fill="#10B981"/>
+    <text x="88" y="62" fill="#9CA3AF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.8">OPEN TO OPPORTUNITIES · JAKARTA, ID</text>
+
+    <!-- Display Name -->
+    <text x="56" y="136" fill="#F9FAFB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2">Ibnu Abi Ad-Dunya</text>
+
+    <!-- Role Subtitle -->
+    <text x="56" y="174" fill="#10B981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="-0.2">Full-Stack &amp; Mobile Software Engineer</text>
+
+    <!-- Tagline -->
+    <text x="56" y="214" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Architecting reliable web, mobile, and AI-assisted systems</text>
+    <text x="56" y="236" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">with TypeScript, React, NestJS, PostgreSQL &amp; Kotlin.</text>
+
+    <!-- Subtle Accent Rule -->
+    <rect x="56" y="268" width="204" height="2" rx="1" fill="url(#accent-line-dark)"/>
+
+    <!-- Right Column: Spec Card -->
+    <rect x="780" y="48" width="364" height="224" rx="12" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <line x1="780" y1="84" x2="1144" y2="84" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Window Dots & Label -->
+    <circle cx="802" cy="66" r="4.5" fill="#30363D"/>
+    <circle cx="818" cy="66" r="4.5" fill="#30363D"/>
+    <circle cx="834" cy="66" r="4.5" fill="#30363D"/>
+    <text x="1124" y="70" text-anchor="end" fill="#6E7681" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">profile.spec</text>
+
+    <!-- Key-Value Spec Rows -->
+    <text x="802" y="114" fill="#6E7681" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">handle</text>
+    <text x="886" y="114" fill="#E5E7EB" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">@Hiraetha</text>
+
+    <text x="802" y="144" fill="#6E7681" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">base</text>
+    <text x="886" y="144" fill="#E5E7EB" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">SMKN 12 Jakarta · RPL</text>
+
+    <text x="802" y="174" fill="#6E7681" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">focus</text>
+    <text x="886" y="174" fill="#E5E7EB" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">Full-Stack · Mobile · AI</text>
+
+    <text x="802" y="204" fill="#6E7681" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">honor</text>
+    <text x="886" y="204" fill="#E5E7EB" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">LKS ITSSB 2026 (4th)</text>
+
+    <text x="802" y="234" fill="#6E7681" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">web</text>
+    <text x="886" y="234" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">ibnudev.web.id</text>
+  </g>
+
+  <!-- Outer Hairline Border -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" stroke="#30363D" stroke-width="1"/>
+</svg>
