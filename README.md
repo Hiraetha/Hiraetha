@@ -83,7 +83,7 @@ Software Engineering student at **SMKN 12 Jakarta** focused on full-stack web ap
 
 | Year | Credential / Award | Issuer | Verification |
 | :--- | :--- | :--- | :--- |
-| **2026** | **4th Place (Juara Harapan 2) — LKS SMK IT Software Solution for Business** | Sudin Pendidikan Wilayah I Jakarta Utara | Regional Competition |
+| **2026** | **5th Place (Juara Harapan 2) — LKS SMK IT Software Solution for Business** | Sudin Pendidikan Wilayah I Jakarta Utara | Regional Competition |
 | **2026** | **Front-End Web Developer (45 Hours)** | Dicoding Indonesia | [Certificate](https://dicoding.com/certificates/MRZMWK04RPYQ) |
 | **2026** | **Web Programming Fundamentals (41 Hours)** | Dicoding × Google Developers Partner | [Certificate](https://dicoding.com/certificates/ERZR2RMEQPYV) |
 | **2026** | **Cloud Computing & Generative AI on AWS** | Dicoding × Amazon Web Services | [Certificate](https://dicoding.com/certificates/2VX35DKO3PYQ) |
