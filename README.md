@@ -34,7 +34,7 @@
 Software Engineering student at **SMKN 12 Jakarta** focused on full-stack web applications, cross-platform & native mobile apps, and practical AI-assisted business software. I care about clean architecture, deterministic engineering where accuracy matters, and shipping interfaces that feel fast and effortless to use.
 
 - **Current focus:** Building end-to-end TypeScript systems (**React**, **React Native / Expo**, **NestJS**, **PostgreSQL**) and human-in-the-loop AI workflows.
-- **Competition highlight:** **4th Place (Juara Harapan 2)** — *LKS SMK Wilayah I Jakarta Utara*, IT Software Solution for Business (2026).
+- **Competition highlight:** **5th Place (Juara Harapan 2)** — *LKS SMK Wilayah I Jakarta Utara*, IT Software Solution for Business (2026).
 - **Availability:** Open to software engineering internships, freelance projects, and technical collaborations.
 
 ---
